@@ -53,8 +53,15 @@ Programa: [`programas/programa-pregrado.pdf`](programas/programa-pregrado.pdf)
 ## Talleres y proyecto
 
 Los talleres y el proyecto **no se entregan en este repositorio**. Cada estudiante recibe un
-repositorio privado propio en la organización del curso; las instrucciones están en
-[`guias/guia-estudiante.md`](guias/guia-estudiante.md) y la guía del proyecto en
+repositorio privado propio en la organización del curso. Cómo recibir, trabajar y entregar cada
+actividad, paso a paso y con ejemplos:
+
+- [`manuales/manual-estudiante.pdf`](manuales/manual-estudiante.pdf): cómo entregar los talleres, el
+  proyecto y los parciales, y cómo leer la calificación automática.
+- [`manuales/manual-github-basico.pdf`](manuales/manual-github-basico.pdf): lo necesario de GitHub y
+  Git para el curso, desde la cuenta hasta resolver un conflicto.
+
+Versión corta en [`guias/guia-estudiante.md`](guias/guia-estudiante.md); la guía del proyecto está en
 [`guias/guia-proyecto.md`](guias/guia-proyecto.md).
 
 ## Datos
