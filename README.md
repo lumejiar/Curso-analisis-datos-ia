@@ -1,118 +1,83 @@
-# Ciencia de Datos y Analítica Avanzada
+# Ciencia de datos y analítica
 
-Repositorio del curso **Ciencia de Datos y Analítica Avanzada** — Universidad Nacional de Colombia, Sede Palmira.
+Universidad Nacional de Colombia, sede Palmira · Prof. Luis Fernando Mejía Rodríguez
+(`lumejiar@unal.edu.co`)
 
-**Docente:** Luis Fernando Mejía Rodríguez · `lumejiar@unal.edu.co`
+Material del curso en sus dos versiones: la asignatura del núcleo común de las especializaciones en
+Analítica de Datos e Inteligencia Artificial, y la asignatura de pregrado *Ciencia de datos y
+analítica avanzada*. Los cuadernos se abren en Google Colab con el botón de cada fila, sin instalar
+nada. Cada cuaderno indica qué capítulo de la bibliografía estudiar.
 
-Aquí encontrarás los notebooks de cada módulo, listos para abrir en Google Colab, junto con las instrucciones de entrega y revisión.
+## Especialización
 
----
+Programa: [`programas/programa-especializacion.pdf`](programas/programa-especializacion.pdf)
 
-## 📓 Cuadernos del curso
+| Semana | Cuaderno | Tema | |
+|---|---|---|---|
+| 1 | 01 | Colab y Jupyter; variables, tipos, operaciones, condicionales, ciclos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/01-python-basico.ipynb) |
+| 2 | 02 | Listas, tuplas, diccionarios, conjuntos, comprensiones, funciones, archivos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/02-estructuras-funciones.ipynb) |
+| 2 | 04 | Git y GitHub desde Colab y desde la terminal; cómo se entregan los talleres | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/04-git-github.ipynb) |
+| 3 | 03 | Arreglos, vectorización, indexado, máscaras, agregaciones, aleatorios | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/03-numpy.ipynb) |
+| 4 | 05 | Series y DataFrame, lectura de CSV, selección, filtros, operaciones | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/05-pandas-intro.ipynb) |
+| 5 | 06 | Tipos, datos faltantes, duplicados, atípicos, texto y expresiones regulares | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/06-limpieza-texto.ipynb) |
+| 6–7 | 07 | Fechas, `merge`, `concat`, `groupby`, tablas dinámicas, formato largo y ancho | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/07-uniones-agrupacion.ipynb) |
+| 8 | 08 | Matplotlib y Seaborn: qué gráfico para qué pregunta | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/08-visualizacion.ipynb) |
+| 9–10 | 09 | Análisis exploratorio completo: producción agrícola del Valle (EVA) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/09-eda-caso.ipynb) |
+| 11 | 10 | Contar un análisis; cuadernos limpios, entornos, semillas, Git | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/10-comunicacion-reproducibilidad.ipynb) |
+| 12 | 11 | Primer modelo con scikit-learn: regresión lineal, división entrenamiento/prueba, métricas | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/11-regresion.ipynb) |
+| 13–14 | 12 | Regresión logística y k-vecinos, matriz de confusión, validación cruzada, *pipelines* | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/12-clasificacion-validacion.ipynb) |
 
-| Módulo | Semanas | Tema | Notebook |
-| ------ | ------- | ---- | -------- |
-| 1 | 1-3 | Fundamentos de Python para datos | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-01-fundamentos/Cuadernos/Introduccion_Ciencia_de_Datos.ipynb) |
-| 2 | 4-6 | Manipulación de datos con Pandas | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-02-pandas/Cuadernos/Ciencias_de_Datos_pandas.ipynb) |
-| 3 | 7-8 | Visualización y análisis exploratorio (EDA) | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-03-visualizacion/Cuadernos/Visualizacion.ipynb) |
-| 4 | 9-10 | Visualización avanzada y comunicación | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-04-visualizacion-avanzada/Cuadernos/Visualizacion_Avanzada_Comunicacion.ipynb) |
-| 5 | 11 | Estadística aplicada | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-05-estadistica/Cuadernos/Estadistica_Aplicada.ipynb) |
-| 6 | 12-14 | Machine Learning | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-06-ml/Cuadernos/Redes_IA.ipynb) |
-| 7 | 15-16 | Proyecto Final | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/modulo-07-proyecto-final/Cuadernos/Proyecto_Final.ipynb) |
+## Pregrado
 
----
+Programa: [`programas/programa-pregrado.pdf`](programas/programa-pregrado.pdf)
 
-## 📁 Estructura de cada módulo
+| Semana | Cuaderno | Tema | |
+|---|---|---|---|
+| 1 | 01 | Colab y Jupyter; variables, tipos, operaciones, condicionales, ciclos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/01-python-basico.ipynb) |
+| 1 | 04 | Git y GitHub desde Colab y desde la terminal; cómo se entregan los talleres | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/04-git-github.ipynb) |
+| 2 | 02 | Listas, tuplas, diccionarios, conjuntos, comprensiones, funciones, archivos | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/02-estructuras-funciones.ipynb) |
+| 3 | 03 | Arreglos, vectorización, indexado, máscaras, agregaciones, aleatorios | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/03-numpy.ipynb) |
+| 4 | 05 | Series y DataFrame, lectura de CSV, selección, filtros, operaciones | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/05-pandas-intro.ipynb) |
+| 5 | 06 | Tipos, datos faltantes, duplicados, atípicos, texto y expresiones regulares | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/06-limpieza-texto.ipynb) |
+| 6 | 07 | Fechas, `merge`, `concat`, `groupby`, tablas dinámicas, formato largo y ancho | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/07-uniones-agrupacion.ipynb) |
+| 7 | 08 | Matplotlib y Seaborn: qué gráfico para qué pregunta | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/08-visualizacion.ipynb) |
+| 8 | 09 | Análisis exploratorio completo: producción agrícola del Valle (EVA) | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/09-eda-caso.ipynb) |
+| 9 | 13 | Muestreo, intervalos, pruebas de hipótesis, *bootstrap*, ANOVA | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/13-estadistica-aplicada.ipynb) |
+| 10 | 10 | Contar un análisis; cuadernos limpios, entornos, semillas, Git | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/10-comunicacion-reproducibilidad.ipynb) |
+| 10 | 16 | Gráficos interactivos y un tablero sencillo con Plotly | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/16-tableros-plotly.ipynb) |
+| 11 | 11 | Primer modelo con scikit-learn: regresión lineal, división entrenamiento/prueba, métricas | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/11-regresion.ipynb) |
+| 12 | 12 | Regresión logística y k-vecinos, matriz de confusión, validación cruzada, *pipelines* | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/12-clasificacion-validacion.ipynb) |
+| 13 | 14 | Árboles de decisión, bosques aleatorios, *gradient boosting*, importancia de variables | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/14-arboles-ensambles.ipynb) |
+| 14 | 15 | k-medias, número de grupos, PCA | [![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/lumejiar/Curso-analisis-datos-ia/blob/main/cuadernos/15-no-supervisado.ipynb) |
 
-Cada carpeta de módulo contiene:
+## Talleres y proyecto
 
-- `README.md` — Indicaciones específicas del módulo (contenidos y guía de entrega).
-- `Cuadernos/` — Notebook(s) de la clase, con su enlace de "Open in Colab".
-- `Entregas/` — Carpeta destino para las entregas de los estudiantes (vía Pull Request).
+Los talleres y el proyecto **no se entregan en este repositorio**. Cada estudiante recibe un
+repositorio privado propio en la organización del curso; las instrucciones están en
+[`guias/guia-estudiante.md`](guias/guia-estudiante.md) y la guía del proyecto en
+[`guias/guia-proyecto.md`](guias/guia-proyecto.md).
 
----
+## Datos
 
-## 🚀 Cómo trabajar y entregar tus ejercicios
+Datos abiertos del sector (Ministerio de Agricultura, CVC, Fondo Nacional del Ganado, UCI), con su
+fuente y licencia en [`datos/LEEME.md`](datos/LEEME.md).
 
-1. **Haz un fork de este repositorio** a tu cuenta de GitHub (solo la primera vez).
-2. Abre el notebook del módulo correspondiente en Colab usando el botón **Open in Colab** de la tabla de arriba (ábrelo desde tu fork).
-3. Trabaja en el notebook y guárdalo en tu fork: **Archivo → Guardar una copia en GitHub**, en la ruta:
-   ```
-   modulo-XX-nombre/Entregas/Nombre_Apellido.ipynb
-   ```
-4. Crea un **Pull Request** desde tu fork hacia este repositorio.
-5. El profesor revisará tu Pull Request, dejará comentarios, observaciones y la calificación directamente ahí.
-6. Recibirás una notificación de GitHub con tu retroalimentación, visible en la pestaña **Pull Requests** de este repositorio.
+## Bibliografía principal
 
-Para instrucciones detalladas paso a paso, consulta el `README.md` de cada módulo.
+- McKinney, W. (2022). *Python for Data Analysis* (3.ª ed.). O'Reilly. Abierto en <https://wesmckinney.com/book/>.
+- VanderPlas, J. (2016). *Python Data Science Handbook*. O'Reilly. Abierto en <https://jakevdp.github.io/PythonDataScienceHandbook/>.
+- Igual, L. y Seguí, S. (2017). *Introduction to Data Science: A Python Approach*. Springer.
+- Pregrado, además: Bruce, Bruce y Gedeck (2020), *Practical Statistics for Data Scientists* (2.ª ed.);
+  Géron (2023), *Hands-On Machine Learning with Scikit-Learn, Keras, and TensorFlow* (3.ª ed.).
 
----
+## Trabajar en su computador
 
-## 📚 Módulos del curso
+```bash
+git clone https://github.com/lumejiar/Curso-analisis-datos-ia.git
+cd Curso-analisis-datos-ia
+pip install -r requirements.txt
+jupyter lab
+```
 
-- [Módulo 1: Fundamentos de Python para datos](modulo-01-fundamentos/README.md)
-- [Módulo 2: Manipulación de datos con Pandas](modulo-02-pandas/README.md)
-- [Módulo 3: Visualización y análisis exploratorio](modulo-03-visualizacion/README.md)
-- [Módulo 4: Visualización avanzada y comunicación](modulo-04-visualizacion-avanzada/README.md)
-- [Módulo 5: Estadística aplicada](modulo-05-estadistica/README.md)
-- [Módulo 6: Machine Learning](modulo-06-ml/README.md)
-- [Módulo 7: Proyecto Final](modulo-07-proyecto-final/README.md)
-
----
-
-## 📊 Evaluación
-
-| Actividad | Descripción | % |
-| --------- | ----------- | --- |
-| Talleres (4) | Ejercicios prácticos individuales | 30% |
-| Parcial teórico-práctico | Evaluación de conceptos y programación | 20% |
-| Proyecto integrador | Proyecto en grupos interdisciplinarios | 40% |
-| Participación | Foros, discusión, revisión entre pares | 10% |
-
----
-
-## 💻 Software y entorno de desarrollo
-
-Todo el software es gratuito y de código abierto:
-
-- Python 3.9+, Jupyter Notebook / JupyterLab, Google Colab
-- Git y GitHub (control de versiones y entregas)
-- Visual Studio Code / GitHub Codespaces (entorno preconfigurado, ver `.devcontainer/`)
-
-**Bibliotecas principales:** numpy, pandas, matplotlib, seaborn, plotly, scikit-learn, xgboost, tensorflow, pytorch, statsmodels, jupyter.
-
----
-
-## 📖 Bibliografía principal
-
-- McKinney, W. (2022). *Python for Data Analysis* (3ra ed.). O'Reilly Media.
-- Géron, A. (2022). *Hands-On Machine Learning with Scikit-Learn, Keras & TensorFlow* (3ra ed.). O'Reilly Media.
-- Bruce, P., Bruce, A., y Gedeck, P. (2020). *Practical Statistics for Data Scientists* (2da ed.). O'Reilly Media.
-
-### Recursos digitales
-
-- [Kaggle](https://www.kaggle.com) — Datasets y competencias
-- [Scikit-learn Docs](https://scikit-learn.org/stable/)
-- [TensorFlow Tutorials](https://www.tensorflow.org/tutorials)
-- [Hugging Face](https://huggingface.co)
-- [Fast.ai](https://www.fast.ai)
-- [Datos Abiertos Colombia](https://www.datos.gov.co)
-- [AgroNet](https://www.agronet.gov.co)
-
----
-
-## 📚 Material Complementario y Recursos Recomendados
-
-Para profundizar en el dominio de Git y GitHub, se sugiere revisar los siguientes manuales oficiales, guías rápidas y entornos interactivos:
-
-### 📖 Libros y Manuales en PDF
-* **[Libro Oficial] Pro Git - Scott Chacon & Ben Straub:** La "Biblia" de Git. Es un libro completo, gratuito y de distribución legal. Para el inicio del curso, se recomienda leer con especial atención los **Capítulos 1 y 2**.
-  * 🌐 [Descargar PDF Gratis en Español](https://git-scm.com/book/es/v2)
-* **[Cheat Sheet] GitHub Git Cheat Sheet Oficial:** Una guía visual de referencia rápida de dos páginas con todos los comandos esenciales de consola que usaremos en los laboratorios.
-  * 🌐 [Descargar Chuleta en PDF](https://training.github.com/downloads/es_ES/github-git-cheat-sheet.pdf)
-
-### 🎮 Tutoriales Interactivos y Gamificados
-* **Learn Git Branching:** Un simulador web excelente e interactivo en español. Te permite escribir comandos en una terminal ficticia y ver mediante diagramas de nodos dinámicos qué le ocurre a tus ramas y commits. ¡Ideal para perderle el miedo a la consola!
-  * 🕹️ [Jugar y Aprender en Línea](https://learngitbranching.js.org/?locale=es_ES)
-* **GitHub Skills:** Cursos oficiales de corta duración (10-15 minutos) guiados por un bot dentro de tu propia cuenta de GitHub. Muy recomendado el curso *“Introduction to GitHub”*.
-  * 🛠️ [Acceder a GitHub Skills](https://skills.github.com/)
+También puede abrir el repositorio en GitHub Codespaces (*Code → Codespaces*): el entorno ya trae
+Python y las bibliotecas del curso.
